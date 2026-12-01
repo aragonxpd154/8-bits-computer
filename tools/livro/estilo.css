@@ -1,0 +1,185 @@
+/* Livro do Computador 8 Bits — Marcos Silva dos Santos — GPL-3.0 */
+:root {
+  --verde: #1d5c38; --verde2: #2f7a4d; --cobre: #a8612a; --ink: #1b2430; --cinza: #5d6874;
+  --linha: #d9dee2; --fundo: #f4f6f4; --azul: #2b5f9e; --verm: #b3362f; --amar: #a7741c;
+}
+@page {
+  size: A4; margin: 22mm 20mm 24mm 25mm;
+  @bottom-center { content: counter(page); font: 9pt "Fira Sans"; color: #5d6874; }
+}
+@page :left {
+  margin-left: 20mm; margin-right: 25mm;
+  @top-left { content: "Computador de 8 Bits em Lógica TTL"; font: 8pt "Fira Sans"; color: #8a949e; letter-spacing: .04em; }
+  @bottom-center { content: none; }
+  @bottom-left { content: counter(page); font: 9pt "Fira Sans"; color: #5d6874; }
+}
+@page :right {
+  @top-right { content: string(capitulo); font: 8pt "Fira Sans"; color: #8a949e; letter-spacing: .04em; }
+  @bottom-center { content: none; }
+  @bottom-right { content: counter(page); font: 9pt "Fira Sans"; color: #5d6874; }
+}
+@page :blank { @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+@page capa { margin: 0; @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } @bottom-center { content: none; } }
+@page parte { @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+@page esquema { size: A4 landscape; margin: 12mm 12mm 14mm 12mm;
+  @top-left { content: none; } @top-right { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: counter(page); font: 9pt "Fira Sans"; color: #5d6874; } }
+@page cap1 { @top-left { content: none; } @top-right { content: none; } }
+
+html { font-family: "Crimson Text", "DejaVu Serif", serif; font-size: 11.6pt; line-height: 1.42; color: var(--ink);
+  hyphens: auto; text-align: justify; }
+body { margin: 0; }
+p { margin: 0 0 .55em; orphans: 3; widows: 3; }
+a { color: inherit; text-decoration: none; }
+b, strong { font-weight: 700; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: .78em; background: #eef1ee; padding: 0 .18em;
+  border-radius: 2px; hyphens: none; }
+pre { font-family: "DejaVu Sans Mono", monospace; font-size: 7.9pt; line-height: 1.38; background: #f3f5f3;
+  border-left: 2.5pt solid var(--verde2); padding: 6pt 9pt; margin: .5em 0 .9em; white-space: pre-wrap;
+  text-align: left; page-break-inside: avoid; hyphens: none; }
+pre code { background: none; padding: 0; font-size: 1em; }
+sub, sup { font-size: .68em; line-height: 0; }
+ul, ol { margin: .2em 0 .7em; padding-left: 1.3em; }
+li { margin-bottom: .2em; }
+hr { border: 0; border-top: .6pt solid var(--linha); margin: 1em 0; }
+
+/* ---------- títulos ---------- */
+h1, h2, h3, h4 { font-family: "Fira Sans", sans-serif; text-align: left; hyphens: none; color: var(--ink);
+  page-break-after: avoid; break-after: avoid; }
+.capitulo { page-break-before: right; break-before: right; }
+.capitulo.apendice { page-break-before: page; break-before: page; }
+.capitulo.frente { page-break-before: right; }
+p.cap-num { font-family: "Fira Sans"; font-weight: 600; text-transform: uppercase; letter-spacing: .16em;
+  font-size: 9.5pt; color: var(--cobre); margin: 18mm 0 2mm; text-align: left; }
+h1.cap { font-size: 25pt; font-weight: 700; line-height: 1.12; margin: 0 0 9mm; padding-bottom: 4mm;
+  border-bottom: 1.6pt solid var(--verde); string-set: capitulo content(text); color: var(--verde); }
+h1.cap.frente { margin-top: 18mm; }
+h2 { font-size: 14.5pt; font-weight: 600; margin: 1.35em 0 .45em; color: var(--verde); }
+h2 .sn, h3 .sn { color: var(--cobre); font-weight: 600; margin-right: .35em; }
+h3 { font-size: 11.6pt; font-weight: 600; margin: 1.1em 0 .35em; }
+h4 { font-size: 10.5pt; font-weight: 600; margin: .9em 0 .25em; color: var(--cinza); }
+
+/* ---------- partes ---------- */
+section.parte { page: parte; page-break-before: right; break-before: right; page-break-after: always;
+  padding-top: 70mm; text-align: left; }
+.parte-num { font-family: "Fira Sans"; font-size: 12pt; letter-spacing: .3em; text-transform: uppercase; color: var(--cobre);
+  margin: 0; }
+h1.parte-tit { font-size: 34pt; color: var(--verde); margin: 3mm 0 8mm; border-bottom: 2pt solid var(--cobre);
+  padding-bottom: 5mm; }
+.parte-txt { font-size: 13pt; font-style: italic; color: var(--cinza); max-width: 130mm; }
+section.parte ul { font-family: "Fira Sans"; font-size: 10pt; color: var(--cinza); list-style: none; padding: 0; }
+
+/* ---------- capa / rosto ---------- */
+section.capa { page: capa; height: 297mm; width: 210mm; background-color: #0f2d1d; background-size: 210mm 297mm;
+  color: white; position: relative; page-break-after: always; overflow: hidden; }
+.capa-topo { position: absolute; left: 22mm; right: 20mm; top: 26mm; }
+.capa-serie { font-family: "Fira Sans"; letter-spacing: .32em; text-transform: uppercase; font-size: 9pt; color: #e2a66d;
+  margin: 0 0 7mm; }
+h1.capa-tit { font-family: "Fira Sans"; font-weight: 700; font-size: 46pt; line-height: 1.0; color: #ffffff; margin: 0;
+  letter-spacing: -.01em; border: 0; padding: 0; }
+.capa-tit2 { font-family: "Fira Sans"; font-weight: 300; font-size: 30pt; color: #e2a66d; margin: 2mm 0 7mm;
+  text-align: left; letter-spacing: .01em; }
+.capa-sub { font-family: "Crimson Text"; font-style: italic; font-size: 14.5pt; line-height: 1.3; color: #cfe3d6;
+  text-align: left; margin: 0; }
+.capa-bus { position: absolute; left: 22mm; top: 112mm; font-family: "DejaVu Sans Mono"; }
+.capa-bus .bit { display: inline-block; width: 7.2mm; text-align: center; }
+.capa-bus .bit i { display: block; width: 3.6mm; height: 3.6mm; margin: 0 auto 1mm; border-radius: 50%;
+  background: #3a1512; border: .4pt solid #6b2a24; }
+.capa-bus .bit i.on { background: #ff4a3a; border-color: #ffb3a8; box-shadow: 0 0 2.5mm #ff4a3a; }
+.capa-bus small { font-size: 5.5pt; color: #8fb39c; }
+.capa-bus .bus-val { display: inline-block; vertical-align: top; margin-left: 5mm; font-size: 9pt; color: #e2a66d;
+  padding-top: .4mm; }
+img.capa-img { position: absolute; left: 14mm; top: 138mm; width: 182mm; }
+.capa-pe { position: absolute; left: 22mm; right: 20mm; bottom: 17mm; border-top: .8pt solid #e2a66d; padding-top: 4mm; }
+.capa-autor { font-family: "Fira Sans"; font-size: 15pt; font-weight: 600; margin: 0; color: white; text-align: left; }
+.capa-ed { font-family: "Fira Sans"; font-size: 9pt; color: #9fc0aa; margin: 1mm 0 0; text-align: left; letter-spacing: .04em; }
+section.rosto { page: capa; page-break-before: right; padding: 55mm 25mm 0; text-align: center; height: 230mm; }
+.rosto-autor { font-family: "Fira Sans"; font-size: 13pt; letter-spacing: .08em; color: var(--cinza); text-align: center; }
+h1.rosto-tit { font-family: "Fira Sans"; font-size: 28pt; color: var(--verde); margin: 18mm 0 8mm; text-align: center; }
+.rosto-sub { font-style: italic; font-size: 14pt; color: var(--cinza); text-align: center; }
+img.rosto-logo { width: 46mm; margin-top: 30mm; }
+.rosto-ed { font-family: "Fira Sans"; font-size: 10pt; color: var(--cinza); margin-top: 30mm; text-align: center; }
+section.ficha { page: capa; page-break-before: always; padding: 170mm 25mm 0 25mm; font-size: 9.5pt; color: var(--cinza); }
+.ficha-pe { font-size: 8pt; }
+
+/* ---------- sumário ---------- */
+section.sumario { page-break-before: right; }
+ul.toc { list-style: none; padding: 0; margin: 0; font-family: "Fira Sans"; text-align: left; }
+ul.toc li { margin: 0; }
+ul.toc a::after { content: leader('.') target-counter(attr(href), page); color: var(--cinza); }
+li.t-parte { font-size: 10.5pt; font-weight: 700; color: var(--cobre); text-transform: uppercase; letter-spacing: .08em;
+  margin-top: 5mm !important; page-break-after: avoid; }
+li.t-parte a::after { content: none; }
+li.t-cap { font-size: 10.5pt; font-weight: 600; margin-top: 2.2mm !important; color: var(--verde); page-break-after: avoid; }
+li.t-frente { font-size: 10.5pt; font-weight: 600; margin-top: 2mm !important; }
+li.t-sec { font-size: 8.8pt; color: #3d4650; padding-left: 9mm; }
+.tn { display: inline-block; min-width: 9mm; color: var(--cobre); }
+li.t-sec .tn { min-width: 10mm; }
+
+/* ---------- figuras, tabelas ---------- */
+figure.fig { margin: .8em auto 1.1em; page-break-inside: avoid; break-inside: avoid; text-align: center; }
+figure.fig img { max-width: 100%; display: block; margin: 0 auto; }
+figcaption { font-family: "Fira Sans"; font-size: 8.6pt; color: var(--cinza); margin-top: 2mm; text-align: center;
+  line-height: 1.3; hyphens: none; }
+figcaption b { color: var(--verde); }
+table { border-collapse: collapse; width: 100%; margin: .5em 0 1em; font-family: "Fira Sans"; font-size: 8.6pt;
+  line-height: 1.3; text-align: left; hyphens: none; }
+th { background: var(--verde); color: white; font-weight: 600; padding: 3pt 4pt; text-align: left; }
+td { padding: 2.4pt 4pt; border-bottom: .5pt solid var(--linha); vertical-align: top; }
+tr:nth-child(even) td { background: #f6f8f6; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+table code { font-size: .92em; background: none; padding: 0; }
+table.compacta { font-size: 7.9pt; }
+table.compacta td { padding: 1.8pt 3.5pt; }
+table.micro td { font-size: 7.1pt; }
+table.micro .sig { font-weight: 600; color: var(--verde); }
+table.micro code.hx { color: var(--cobre); font-size: 6.8pt; }
+table.traco td { font-size: 7.3pt; }
+table.traco .bin { color: #8a949e; font-family: "DejaVu Sans Mono"; font-size: 6.4pt; }
+table.num td:not(:first-child), table.num th:not(:first-child) { text-align: right; }
+table.cabos td { font-size: 7.4pt; }
+.nota-tab { font-family: "Fira Sans"; font-size: 8.6pt; color: var(--cinza); }
+span.dip { display: inline-block; white-space: nowrap; }
+span.dip i { display: inline-block; width: 3.2pt; height: 7pt; margin-right: 1.3pt; border: .5pt solid #7d8790;
+  background: #fff; vertical-align: middle; position: relative; }
+span.dip i.on { background: var(--azul); border-color: var(--azul); }
+p.saida { font-family: "Fira Sans"; font-size: 8.8pt; background: #eef3ef; padding: 4pt 7pt; border-radius: 2pt; text-align: left; }
+pre.hexdump { font-size: 7.4pt; border-left-color: var(--cobre); }
+.pinagens { text-align: left; font-size: 0; }
+.pinagens img { display: inline-block; width: 31%; margin: 0 1.1% 4mm 1.1%; vertical-align: top; }
+
+/* ---------- equações e destaques ---------- */
+div.eq { font-family: "Crimson Text", "DejaVu Serif"; font-style: italic; font-size: 13pt; text-align: center; margin: .55em 0 .8em;
+  page-break-inside: avoid; hyphens: none; }
+div.eq b { font-style: normal; }
+.frac { display: inline-block; vertical-align: middle; text-align: center; margin: 0 .15em; }
+.frac > span { display: block; padding: 0 .25em; }
+.frac .num { border-bottom: .7pt solid var(--ink); }
+.calc, .nota, .atencao, .pratica { margin: .8em 0 1em; padding: 7pt 10pt 4pt; border-radius: 2pt; page-break-inside: avoid; }
+.calc { background: #f2f5f8; border-left: 3pt solid var(--azul); }
+.nota { background: #f3f6f2; border-left: 3pt solid var(--verde2); }
+.atencao { background: #fbf3ee; border-left: 3pt solid var(--verm); }
+.pratica { background: #fbf7ec; border-left: 3pt solid var(--amar); }
+.calc > p:first-child, .nota > p:first-child, .atencao > p:first-child, .pratica > p:first-child {
+  font-family: "Fira Sans"; font-weight: 600; font-size: 9.6pt; letter-spacing: .01em; margin-bottom: .3em; }
+.calc > p:first-child { color: var(--azul); }
+.nota > p:first-child { color: var(--verde2); }
+.atencao > p:first-child { color: var(--verm); }
+.pratica > p:first-child { color: var(--amar); }
+.calc table, .nota table { background: white; }
+.lado { display: flex; gap: 6mm; align-items: flex-start; }
+.lado > * { flex: 1; }
+.resumo { font-family: "Fira Sans"; font-size: 9.4pt; color: var(--cinza); border-top: .6pt solid var(--linha);
+  border-bottom: .6pt solid var(--linha); padding: 3mm 0; margin: 0 0 6mm; text-align: left; }
+.resumo b { color: var(--verde); }
+.quebra { page-break-before: always; }
+
+/* ---------- esquemas ---------- */
+div.esquema-pg { page: esquema; page-break-before: always; page-break-after: always; text-align: center; }
+div.esquema-pg img { width: 100%; max-height: 166mm; object-fit: contain; }
+p.esq-tit { font-family: "Fira Sans"; font-weight: 600; font-size: 10pt; color: var(--verde); margin: 0 0 2mm; text-align: left; }
+.ov { text-decoration: overline; }
+.rm { font-style: normal; }
+div.eq sub, div.eq sup { font-size: .62em; }

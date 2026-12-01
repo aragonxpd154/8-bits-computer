@@ -1,0 +1,1 @@
+%parte III | Construção | Das placas encomendadas à fábrica ao computador ligado pela primeira vez: soldagem na ordem certa, montagem na base, os 58 cabos, a gravação das EEPROMs e a subida do sistema por etapas, com as medidas esperadas em cada uma.

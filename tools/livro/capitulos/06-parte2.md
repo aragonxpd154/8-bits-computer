@@ -1,0 +1,1 @@
+%parte II | O circuito, placa a placa | Cada placa aberta a partir do esquema real: o que cada circuito integrado faz, por que cada componente tem o valor que tem, e os cálculos que provam que tudo funciona com folga.

@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/display-decimal/display-decimal.kicad_pcb **
+** Drc report for hardware/kicad/display-decimal/display-decimal.kicad_pcb **
 ** Created on 2026-11-01 13:24:13 **
 
 ** Found 94 DRC violations **

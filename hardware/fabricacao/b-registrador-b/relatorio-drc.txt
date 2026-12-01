@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/b-registrador-b/b-registrador-b.kicad_pcb **
+** Drc report for hardware/kicad/b-registrador-b/b-registrador-b.kicad_pcb **
 ** Created on 2026-11-01 12:52:36 **
 
 ** Found 89 DRC violations **

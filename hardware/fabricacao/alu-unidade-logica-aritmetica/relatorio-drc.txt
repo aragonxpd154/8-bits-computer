@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/alu-unidade-logica-aritmetica/alu-unidade-logica-aritmetica.kicad_pcb **
+** Drc report for hardware/kicad/alu-unidade-logica-aritmetica/alu-unidade-logica-aritmetica.kicad_pcb **
 ** Created on 2026-11-01 13:23:52 **
 
 ** Found 206 DRC violations **

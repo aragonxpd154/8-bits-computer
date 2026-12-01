@@ -14,7 +14,6 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 
 CABECA = '''<title>Computador 8 Bits Montado</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="As 14 placas do Computador 8 Bits v3.0 montadas numa base de madeira com tampa de acrílico, rodando um programa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

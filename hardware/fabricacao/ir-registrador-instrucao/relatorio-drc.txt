@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/ir-registrador-instrucao/ir-registrador-instrucao.kicad_pcb **
+** Drc report for hardware/kicad/ir-registrador-instrucao/ir-registrador-instrucao.kicad_pcb **
 ** Created on 2026-11-01 12:51:23 **
 
 ** Found 84 DRC violations **

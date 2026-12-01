@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/clock-astavel-monoestavel/clock-astavel-monoestavel.kicad_pcb **
+** Drc report for hardware/kicad/clock-astavel-monoestavel/clock-astavel-monoestavel.kicad_pcb **
 ** Created on 2026-11-01 13:12:31 **
 
 ** Found 67 DRC violations **

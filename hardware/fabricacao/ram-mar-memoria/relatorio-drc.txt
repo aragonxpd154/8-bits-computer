@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/ram-mar-memoria/ram-mar-memoria.kicad_pcb **
+** Drc report for hardware/kicad/ram-mar-memoria/ram-mar-memoria.kicad_pcb **
 ** Created on 2026-11-01 12:51:00 **
 
 ** Found 202 DRC violations **

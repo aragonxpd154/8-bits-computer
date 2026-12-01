@@ -91,7 +91,6 @@ def dados():
 
 
 CABECA = '''<title>Placas 3D — Computador 8 Bits</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="As 14 placas do Computador 8 Bits v3.0 de Marcos Silva dos Santos em 3D, com a função de cada uma.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

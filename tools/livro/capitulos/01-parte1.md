@@ -1,0 +1,1 @@
+%parte I | Fundamentos | De onde vieram os computadores e como todos funcionam, os números que eles entendem, as portas lógicas, as peças com que o nosso é feito e a ideia que organiza tudo: um barramento, alguns registradores e uma memória que diz a cada instante quem fala e quem escuta.

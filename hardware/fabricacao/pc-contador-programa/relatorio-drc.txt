@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/pc-contador-programa/pc-contador-programa.kicad_pcb **
+** Drc report for hardware/kicad/pc-contador-programa/pc-contador-programa.kicad_pcb **
 ** Created on 2026-11-01 12:39:49 **
 
 ** Found 59 DRC violations **

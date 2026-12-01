@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/reset-circuito/reset-circuito.kicad_pcb **
+** Drc report for hardware/kicad/reset-circuito/reset-circuito.kicad_pcb **
 ** Created on 2026-11-01 12:39:38 **
 
 ** Found 37 DRC violations **

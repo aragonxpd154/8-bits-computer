@@ -7,6 +7,8 @@ PDFs: [guia visual](pdf/guia-visual-passo-a-passo.pdf) · [manual completo](pdf/
 [esquema elétrico completo](../hardware/esquema-eletrico-completo.pdf) ·
 [guia das placas (PDF)](pdf/guia-das-placas.pdf)
 
+📗 **[Livro técnico (PDF)](pdf/livro-computador-8-bits.pdf)** — fundamentos, cálculos de projeto placa a placa, construção e operação com simulações.
+
 | # | Documento | Conteúdo |
 |---|---|---|
 | 1 | [Arquitetura](01-arquitetura.md) | diagrama de blocos, módulos, ciclo de instrução, conjunto de instruções, tabela completa de sinais |
@@ -20,4 +22,5 @@ PDFs: [guia visual](pdf/guia-visual-passo-a-passo.pdf) · [manual completo](pdf/
 | — | [**Guia das placas**](placas/README.md) | uma página por placa: função, diagrama de funcionamento, esquema, 3D, conectores, componentes e teste |
 | — | [Placas em 3D](3d/README.md) | visualizador interativo, modelos `.stl` (abrem no GitHub), `.glb` e `.step` |
 | — | [Lista de materiais completa](lista-de-materiais-completa.md) | todos os componentes das 14 placas |
+| — | [**Livro técnico (PDF)**](pdf/livro-computador-8-bits.pdf) | ≈200 páginas: história, portas lógicas e Karnaugh, TTL, cálculos de cada placa, temporização, construção, operação e simulações (fonte em `tools/livro/`) |
 | — | [Esquema elétrico completo (PDF)](../hardware/esquema-eletrico-completo.pdf) | capa, diagrama de blocos e os 13 esquemáticos num único PDF |

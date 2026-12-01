@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/out-registrador-saida/out-registrador-saida.kicad_pcb **
+** Drc report for hardware/kicad/out-registrador-saida/out-registrador-saida.kicad_pcb **
 ** Created on 2026-11-01 13:12:41 **
 
 ** Found 84 DRC violations **

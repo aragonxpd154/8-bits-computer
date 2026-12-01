@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/backplane-barramento/backplane-barramento.kicad_pcb **
+** Drc report for hardware/kicad/backplane-barramento/backplane-barramento.kicad_pcb **
 ** Created on 2026-11-01 13:15:24 **
 
 ** Found 293 DRC violations **

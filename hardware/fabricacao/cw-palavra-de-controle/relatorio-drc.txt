@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/cw-palavra-de-controle/cw-palavra-de-controle.kicad_pcb **
+** Drc report for hardware/kicad/cw-palavra-de-controle/cw-palavra-de-controle.kicad_pcb **
 ** Created on 2026-11-03 21:00:12 **
 
 ** Found 172 DRC violations **

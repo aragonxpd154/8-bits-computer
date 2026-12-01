@@ -3,13 +3,14 @@
 import os, sys, re, shutil, subprocess, glob, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..'))
-PAC = '/home/claude/pacote'
+PAC = os.path.join(os.path.dirname(REPO), 'pacote')
 sys.path.insert(0, os.path.join(HERE, 'gerador-kicad'))
 import designs
 
 saida = sys.argv[1]
 parcial = '--parcial' in sys.argv
-stage = '/home/claude/staging_pkg'
+import tempfile
+stage = os.path.join(tempfile.gettempdir(), 'staging_pkg')
 shutil.rmtree(stage, ignore_errors=True)
 dst = os.path.join(stage, '8-bits-computer')
 shutil.copytree(REPO, dst, ignore=shutil.ignore_patterns('__pycache__', '*.pyc', '*.kicad_prl', '*.dsn', '*.ses',

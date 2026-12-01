@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/fetch-contador-passos/fetch-contador-passos.kicad_pcb **
+** Drc report for hardware/kicad/fetch-contador-passos/fetch-contador-passos.kicad_pcb **
 ** Created on 2026-11-01 12:52:08 **
 
 ** Found 69 DRC violations **

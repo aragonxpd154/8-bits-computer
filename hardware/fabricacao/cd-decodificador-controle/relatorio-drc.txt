@@ -1,4 +1,4 @@
-** Drc report for /home/claude/repo/hardware/kicad/cd-decodificador-controle/cd-decodificador-controle.kicad_pcb **
+** Drc report for hardware/kicad/cd-decodificador-controle/cd-decodificador-controle.kicad_pcb **
 ** Created on 2026-11-01 12:51:57 **
 
 ** Found 72 DRC violations **
