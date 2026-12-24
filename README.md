@@ -1,44 +1,34 @@
-<h1 align="center">
-<img alt="8 Bits Computer" src="docs/imagens/logo.png"/>
-<br>
-</h1>
-
-<h4 align="center">
-
-Computador de 8 bits feito só com lógica TTL (série 74LS), EEPROMs e temporizadores 555 —
-**sem microcontrolador, sem CPU pronta**, "como antigamente". Projeto educacional e hobby,
-com esquemas, placas (PCB) e manual para fabricar e montar tudo em casa.
-
-</h4>
-
 <p align="center">
-<img alt="Github top language" src="https://img.shields.io/github/languages/top/aragonxpd154/8-bits-computer">
-<img alt="Repository size" src="https://img.shields.io/github/repo-size/aragonxpd154/8-bits-computer">
-<img alt="Github last commit" src="https://img.shields.io/github/last-commit/aragonxpd154/8-bits-computer">
-<a href="https://github.com/aragonxpd154/8-bits-computer/issues"><img alt="Repository issues" src="https://img.shields.io/github/issues/aragonxpd154/8-bits-computer"></a>
-<img alt="Github license" src="https://img.shields.io/github/license/aragonxpd154/8-bits-computer">
+  <img src="assets/banner.png" alt="Computador de 8 bits em lógica TTL, sem microcontrolador e sem CPU pronta" width="100%">
 </p>
 
 <p align="center">
-<a href="https://aragonxpd154.github.io/8-bits-computer/docs/3d/visualizador.html"><img alt="Abrir o 3D Viewer" src="https://img.shields.io/badge/%E2%96%B6%20Abrir%20o%203D%20Viewer-as%2013%20placas%20em%203D-1d5c34?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0f3a20" height="36"></a>
+  <img src="https://img.shields.io/badge/vers%C3%A3o-3.0-4F46E5" alt="Versão 3.0">
+  <img src="https://img.shields.io/badge/l%C3%B3gica-TTL%2074LS-EE7B30" alt="Lógica TTL da série 74LS">
+  <img src="https://img.shields.io/badge/KiCad-7-314CB0?logo=kicad&logoColor=white" alt="KiCad 7">
+  <img src="https://img.shields.io/badge/DRC-0%20viola%C3%A7%C3%B5es-2DD4BF" alt="DRC sem violações">
+  <img src="https://img.shields.io/badge/microc%C3%B3digo-testado-A78BFA" alt="Microcódigo testado">
+  <img src="https://img.shields.io/badge/licen%C3%A7a-GPL%20v3-9FB7C2" alt="GPL v3">
+</p>
+
+Um **computador de 8 bits** feito só com lógica TTL (série 74LS), EEPROMs e temporizadores 555: **sem microcontrolador e sem CPU pronta**, "como antigamente". É um projeto educacional, com esquemas, placas, firmware e manual em português para fabricar e montar tudo em casa.
+
+<p align="center">
+  <b><a href="https://aragonxpd154.github.io/8-bits-computer/docs/3d/montagem.html">Ver o computador montado em 3D</a></b> · <b><a href="https://aragonxpd154.github.io/8-bits-computer/docs/3d/visualizador.html">Abrir as placas em 3D</a></b> · <b><a href="docs/pdf/livro-computador-8-bits.pdf">Ler o livro técnico (PDF)</a></b>
 </p>
 
 <p align="center">
-<a href="#-o-que-é">O que é</a> ·
-<a href="#-status">Status</a> ·
-<a href="#-o-computador-montado">Montado</a> ·
-<a href="#-as-placas-em-3d">Placas em 3D</a> ·
-<a href="#-passo-a-passo-faça-você-mesmo">Faça você mesmo</a> ·
-<a href="#-conteúdo-do-repositório">Conteúdo</a> ·
-<a href="#-ferramentas">Ferramentas</a> ·
-<a href="#-licença">Licença</a>
+  <a href="https://aragonxpd154.github.io/8-bits-computer/docs/3d/montagem.html"><img src="docs/imagens/montagem/montagem-final.png" alt="Computador de 8 bits montado na base de madeira com tampa de acrílico" width="100%"></a><br>
+  <sub>As 14 placas montadas. Na versão 3D, os LEDs e o display rodam o microcódigo de verdade.</sub>
 </p>
 
 <p align="center">
-<img alt="Diagrama de blocos" src="docs/imagens/diagrama-blocos.png" width="820">
+  <a href="#o-computador-montado">O computador montado</a> · <a href="#as-placas-em-3d">Placas em 3D</a> · <a href="#faça-você-mesmo">Faça você mesmo</a> · <a href="#situação">Situação</a> · <a href="#problemas-comuns">Problemas comuns</a> · <a href="#desenvolvimento">Desenvolvimento</a> · <a href="CHANGELOG.md">Histórico</a>
 </p>
 
-## 🧠 O que é
+## O que é
+
+<p align="center"><img alt="Diagrama de blocos" src="docs/imagens/diagrama-blocos.png" width="100%"></p>
 
 Um computador completo de 8 bits dividido em **13 módulos** (um deles opcional) + **1 backplane** (placa-mãe de interligação):
 
@@ -56,32 +46,28 @@ Um computador completo de 8 bits dividido em **13 módulos** (um deles opcional)
 | [ULA](docs/placas/alu-unidade-logica-aritmetica.md) | 74LS283, 74LS86, 74LS08, 74LS32, 74LS153 | soma, subtração, AND, OR, XOR, NOT |
 | [Registrador de Saída](docs/placas/out-registrador-saida.md) | 2× 74LS173 | valor do display |
 | [Display Decimal](docs/placas/display-decimal.md) | 28C16, 555, 74LS161, 74LS139 | 0…255 ou −128…127 em 4 dígitos |
-| [Backplane](docs/placas/backplane-barramento.md) | — | 5 V protegido, barramento D0…D7 com LEDs, todos os sinais |
+| [Backplane](docs/placas/backplane-barramento.md) | - | 5 V protegido, barramento D0…D7 com LEDs, todos os sinais |
 
 **16 instruções:** `NOP LDA LDI STA ADD SUB AND OR XOR NOT JMP JC JZ OUT HLT` (JC/JZ prontos para uma futura placa de flags).
 Detalhes em [docs/01-arquitetura.md](docs/01-arquitetura.md). Clique no nome de um módulo para ver a página dele.
 
-## 🧱 O computador montado
+## O computador montado
 
 As 14 placas numa base de madeira de 65 × 56 cm, em espaçadores de 25 mm, com tampa de acrílico. Os 58 cabos
 passam por baixo das placas, presos com enforca-gatos. Na versão 3D os LEDs e o display funcionam de verdade:
 a página roda o mesmo microcódigo das EEPROMs (Fibonacci, contador, tabuada…), com clock ajustável e passo a passo.
 
-<p align="center"><a href="https://aragonxpd154.github.io/8-bits-computer/docs/3d/montagem.html"><img alt="Ver o computador montado em 3D" src="https://img.shields.io/badge/%E2%96%B6%20Ver%20montado-computador%20completo%20em%203D-a06b3a?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=5a3a1c" height="36"></a></p>
-
-<p align="center"><img alt="Computador 8 Bits montado na base com tampa de acrílico" src="docs/imagens/montagem/montagem-final.png" width="860"></p>
+[**Ver o computador montado em 3D**](https://aragonxpd154.github.io/8-bits-computer/docs/3d/montagem.html).
 
 Arranjo, medidas e comprimento de cada cabo: [docs/05-interligacao-e-backplane.md](docs/05-interligacao-e-backplane.md).
 
-## 🧊 As placas em 3D
+## As placas em 3D
 
 Cada placa tem uma **página própria** explicando a função dela no computador, como o circuito funciona, o papel
-de cada CI, o que cada LED mostra, o esquemático, a pinagem dos conectores, a lista de componentes e como testar —
+de cada CI, o que cada LED mostra, o esquemático, a pinagem dos conectores, a lista de componentes e como testar,
 além do **modelo 3D** (STL que o GitHub mostra girando no navegador, GLB com as cores reais e STEP para CAD).
 
-<p align="center"><a href="https://aragonxpd154.github.io/8-bits-computer/docs/3d/visualizador.html"><img alt="Abrir o 3D Viewer" src="https://img.shields.io/badge/%E2%96%B6%20Abrir%20o%203D%20Viewer-as%2013%20placas%20em%203D-1d5c34?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0f3a20" height="36"></a></p>
-
-➡️ **[Guia das 13 placas](docs/placas/README.md)** · 🧊 **[3D Viewer (GitHub Pages)](https://aragonxpd154.github.io/8-bits-computer/docs/3d/visualizador.html)** · [como usar e arquivos 3D](docs/3d/README.md)
+**[Guia das 13 placas](docs/placas/README.md)** · **[Visualizador 3D](https://aragonxpd154.github.io/8-bits-computer/docs/3d/visualizador.html)** · [como usar e arquivos 3D](docs/3d/README.md)
 
 <table>
 <tr>
@@ -96,53 +82,63 @@ além do **modelo 3D** (STL que o GitHub mostra girando no navegador, GLB com as
 </tr>
 </table>
 
-## 💻 Status
+## Faça você mesmo
 
-**Versão 3.0 (novembro/2026)** — projeto completo em **KiCad** (abre no Zorin OS/Ubuntu/Windows):
+Comece pelo **[guia visual passo a passo](docs/GUIA-VISUAL-PASSO-A-PASSO.md)**: todo o caminho em diagramas, do arquivo ao computador funcionando.
+
+| Documento | O que é |
+|---|---|
+| [Guia visual (PDF)](docs/pdf/guia-visual-passo-a-passo.pdf) | o mesmo guia, para imprimir |
+| [Manual completo (PDF)](docs/pdf/manual-completo.pdf) | todos os capítulos do manual |
+| [Livro técnico (PDF, ≈200 páginas)](docs/pdf/livro-computador-8-bits.pdf) | teoria, cálculos de cada placa, construção e operação, com simulações ciclo a ciclo |
+| [Esquema elétrico completo (PDF)](hardware/esquema-eletrico-completo.pdf) | todos os esquemáticos num arquivo só |
+| [Lista de materiais](docs/lista-de-materiais-completa.md) | tudo o que comprar |
+| [Placas](hardware/README.md) | imagens, tamanhos e arquivos de cada uma |
+
+<p align="center"><img alt="Roteiro" src="docs/imagens/guia/01-roteiro.png" width="820"></p>
+
+Manual detalhado, capítulo por capítulo, tudo em português:
+
+1. [Arquitetura](docs/01-arquitetura.md): entenda o computador
+2. [Revisão e correções](docs/02-revisao-e-correcoes.md): o que mudou desde a versão EasyEDA
+3. [Fabricação das placas](docs/03-fabricacao-das-placas.md): enviar os Gerbers para a China (JLCPCB/PCBWay)
+4. [Montagem das placas](docs/04-montagem-das-placas.md): componente por componente, com testes
+5. [Interligação e backplane](docs/05-interligacao-e-backplane.md): os 58 cabos e o arranjo na base
+6. [Gravação das EEPROMs](docs/06-gravacao-das-eeproms.md): microcódigo e display com `minipro`
+7. [Programação e uso](docs/07-programacao-e-uso.md): escrever, montar e rodar programas
+8. [Testes e diagnóstico](docs/08-testes-e-diagnostico.md)
+
+## Situação
+
+**Versão 3.0 (novembro de 2026):** projeto completo em **KiCad** (abre no Zorin OS/Ubuntu/Windows):
 
 - [x] Esquemáticos de todos os módulos, com bloco de título e autoria
-- [x] PCBs roteadas de todas as 14 placas, **DRC sem erros** — prontas para fabricação profissional (JLCPCB/PCBWay) e com **serigrafia didática** (sinais nos conectores e LEDs, valores dos componentes)
+- [x] PCBs roteadas de todas as 14 placas, **DRC sem erros**, prontas para fabricação profissional (JLCPCB/PCBWay) e com **serigrafia didática** (sinais nos conectores e LEDs, valores dos componentes)
 - [x] PDFs 1:1 para transferência térmica, fotolitos, mapa de furação e Gerbers para fabricação industrial
 - [x] Backplane (antiga pasta *ASSEMBLY LAYOUT*, que estava vazia) e placa de Reset (que não tinha PCB)
 - [x] Microcódigo completo (Python e C), EEPROM do display, montador e emulador
 - [x] Teste automático do microcódigo: 14 programas de teste, um para cada instrução (`firmware/ferramentas/testar.py`)
-- [x] Revisão de todos os circuitos — 9 erros corrigidos (veja [docs/02-revisao-e-correcoes.md](docs/02-revisao-e-correcoes.md))
+- [x] Revisão de todos os circuitos, com 9 erros corrigidos (veja [docs/02-revisao-e-correcoes.md](docs/02-revisao-e-correcoes.md))
 - [x] Manual completo de fabricação, montagem, gravação e uso
 - [x] Página detalhada de cada placa, com diagrama de funcionamento e **modelo 3D** (STL, GLB, STEP e visualizador)
 - [ ] Testes em bancada de cada placa produzida (o Clock da versão 2.1 já foi testado)
 - [ ] Placa de flags (carry/zero) para `JC`/`JZ`
 
-## ☕ Passo a passo (faça você mesmo)
+## Problemas comuns
 
-> 🖼️ **Comece pelo [Guia visual passo a passo](docs/GUIA-VISUAL-PASSO-A-PASSO.md)** — todo o caminho em diagramas,
-> do arquivo ao computador funcionando. Também em PDF:
-> 📕 [Guia visual (PDF)](docs/pdf/guia-visual-passo-a-passo.pdf) · 📘 [Manual completo (PDF)](docs/pdf/manual-completo.pdf) ·
-> 📄 [Esquema elétrico completo (PDF)](hardware/esquema-eletrico-completo.pdf)
->
-> 📗 **[Livro técnico (PDF, ≈200 páginas)](docs/pdf/livro-computador-8-bits.pdf)** — teoria, cálculos de cada placa,
-> construção e operação com simulações ciclo a ciclo.
+| Sintoma | Solução |
+|---|---|
+| Nada funciona ao ligar | suba o sistema uma placa por vez, na ordem de [testes e diagnóstico](docs/08-testes-e-diagnostico.md) |
+| A RAM perde o programa | ela é volátil: os 16 bytes são gravados pelas chaves DIP a cada vez que liga |
+| `JC` e `JZ` não desviam | dependem da placa de flags, que ainda não existe |
+| Não sei se o programa está certo | rode antes no emulador, em `firmware/ferramentas/emulador.py` |
+| As pastas antigas do EasyEDA sumiram | estão na tag [`v2-easyeda`](https://github.com/aragonxpd154/8-bits-computer/tree/v2-easyeda) |
 
-<p align="center"><img alt="Roteiro" src="docs/imagens/guia/01-roteiro.png" width="820"></p>
+## Desenvolvimento
 
-Manual detalhado, capítulo por capítulo — tudo em português:
+### Estrutura
 
-1. [Arquitetura](docs/01-arquitetura.md) — entenda o computador
-2. [Revisão e correções](docs/02-revisao-e-correcoes.md) — o que mudou desde a versão EasyEDA
-3. [Fabricação das placas](docs/03-fabricacao-das-placas.md) — enviar os Gerbers para a China (JLCPCB/PCBWay)
-4. [Montagem das placas](docs/04-montagem-das-placas.md) — componente por componente, com testes
-5. [Interligação e backplane](docs/05-interligacao-e-backplane.md) — os 58 cabos e o arranjo na base
-6. [Gravação das EEPROMs](docs/06-gravacao-das-eeproms.md) — microcódigo e display com `minipro`
-7. [Programação e uso](docs/07-programacao-e-uso.md) — escrever, montar e rodar programas
-8. [Testes e diagnóstico](docs/08-testes-e-diagnostico.md)
-
-📄 **Esquema elétrico completo em um único PDF:** [hardware/esquema-eletrico-completo.pdf](hardware/esquema-eletrico-completo.pdf)
-🧾 **Lista de materiais:** [docs/lista-de-materiais-completa.md](docs/lista-de-materiais-completa.md)
-🧊 **Cada placa explicada, em 3D:** [docs/placas/README.md](docs/placas/README.md)
-🛠️ **Placas (imagens, tamanhos, arquivos):** [hardware/README.md](hardware/README.md)
-
-## 📁 Conteúdo do repositório
-
-```
+```text
 8-bits-computer/
 ├── README.md                     este arquivo (visão geral, passo a passo, conteúdo)
 ├── CHANGELOG.md                  histórico de versões
@@ -177,7 +173,7 @@ Manual detalhado, capítulo por capítulo — tudo em português:
 └── tools/                            geradores: hardware (KiCad), 3D, documentação, diagramas, PDFs
 ```
 
-### As 14 placas
+#### As 14 placas
 
 | # | Placa (clique para a página) | Pasta |
 |---|---|---|
@@ -199,23 +195,24 @@ Manual detalhado, capítulo por capítulo — tudo em português:
 > As versões antigas em EasyEDA (1.0V–3.0V, 2021) ficam preservadas no histórico do Git, na tag
 > [`v2-easyeda`](https://github.com/aragonxpd154/8-bits-computer/tree/v2-easyeda).
 
-## 🚀 Ferramentas
+### Ferramentas
 
-- [KiCad](https://www.kicad.org/) 7 ou superior — esquemáticos e PCBs
-- [Freerouting](https://github.com/freerouting/freerouting) — autorroteamento
-- [three.js](https://threejs.org/), trimesh e cascadio — modelos e visualizador 3D
-- Python 3 — microcódigo, montador, emulador e geradores
-- `minipro` + TL866II Plus/T48 — gravação das EEPROMs
+- [KiCad](https://www.kicad.org/) 7 ou superior: esquemáticos e PCBs
+- [Freerouting](https://github.com/freerouting/freerouting): autorroteamento
+- [three.js](https://threejs.org/), trimesh e cascadio: modelos e visualizador 3D
+- Python 3: microcódigo, montador, emulador e geradores
+- `minipro` + TL866II Plus/T48: gravação das EEPROMs
 - Histórico: EasyEDA, LTspice, MultisimLive, Hexplorer, Code::Blocks
 
 Para regerar todo o hardware a partir da descrição em Python, veja [tools/gerador-kicad/README.md](tools/gerador-kicad/README.md).
 
-## 📝 Licença
+## Licença
 
-Este projeto está sob a licença GPL v3.0. Veja o arquivo [LICENSE](LICENSE).
+Projeto sob a [GPL versão 3](LICENSE).
 
----
-
-Projeto e autoria: **Marcos Silva dos Santos (MarcosObel)** ♥ — [LinkedIn](https://www.linkedin.com/in/marcosobel) · [GitHub](https://github.com/aragonxpd154)
+<p align="center">
+  <img src="assets/obellab.png" alt="ObelLab: radiodifusão, redes e eletrônica" width="340"><br>
+  <sub>© 2021-2026 <a href="https://github.com/aragonxpd154">Marcos Santos</a> · ObelLab</sub>
+</p>
 
 <sub>English summary: an 8-bit TTL computer (SAP-1 style, no microcontroller) by Marcos Silva dos Santos. Version 3.0 contains complete KiCad schematics and home-fabrication-friendly PCBs for all 13 boards, corrected microcode, EEPROM images, an assembler/emulator, a page per board with 3D models (STL/GLB/STEP and an interactive viewer), and a full build manual (in Portuguese) under `docs/`.</sub>

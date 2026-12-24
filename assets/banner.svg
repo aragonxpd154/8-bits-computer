@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <radialGradient id="OLglow" cx="0.72" cy="0.38" r="0.6"><stop offset="0" stop-color="#6B3410" stop-opacity="0.75"/><stop offset="1" stop-color="#070918" stop-opacity="0"/></radialGradient>
+    <pattern id="OLpontos" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1E2250"/></pattern>
+  </defs>
+  <rect width="1280" height="640" fill="#070918"/>
+  <rect width="1280" height="640" fill="url(#OLglow)"/>
+  <rect width="1280" height="640" fill="url(#OLpontos)" opacity="0.7"/>
+  <svg x="110" y="170" width="300" height="300" viewBox="0 0 512 512" >
+  <title>Um CI TTL e oito LEDs</title>
+  <defs><linearGradient id="LAf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14183A"/><stop offset="1" stop-color="#090B1F"/></linearGradient><radialGradient id="LAb" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FBBF24" stop-opacity="0.6"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient></defs>
+  <rect width="512" height="512" rx="116" fill="url(#LAf)"/>
+  <g fill="#A9AFD6"><rect x="124" y="96" width="14" height="34" rx="4"/><rect x="124" y="246" width="14" height="34" rx="4"/><rect x="160" y="96" width="14" height="34" rx="4"/><rect x="160" y="246" width="14" height="34" rx="4"/><rect x="196" y="96" width="14" height="34" rx="4"/><rect x="196" y="246" width="14" height="34" rx="4"/><rect x="232" y="96" width="14" height="34" rx="4"/><rect x="232" y="246" width="14" height="34" rx="4"/><rect x="268" y="96" width="14" height="34" rx="4"/><rect x="268" y="246" width="14" height="34" rx="4"/><rect x="304" y="96" width="14" height="34" rx="4"/><rect x="304" y="246" width="14" height="34" rx="4"/><rect x="340" y="96" width="14" height="34" rx="4"/><rect x="340" y="246" width="14" height="34" rx="4"/><rect x="376" y="96" width="14" height="34" rx="4"/><rect x="376" y="246" width="14" height="34" rx="4"/></g>
+  <rect x="100" y="124" width="312" height="128" rx="16" fill="#0B0E26" stroke="#363E80" stroke-width="8"/>
+  <path d="M100 172 A 17 17 0 0 1 100 206" fill="#363E80"/><path d="M150 188 H300" stroke="#6B72A8" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="98" cy="362" r="38" fill="url(#LAb)"/><circle cx="98" cy="362" r="15" fill="#FEF3C7"/><circle cx="143" cy="362" r="15" fill="#363E80"/><circle cx="188" cy="362" r="38" fill="url(#LAb)"/><circle cx="188" cy="362" r="15" fill="#FEF3C7"/><circle cx="233" cy="362" r="38" fill="url(#LAb)"/><circle cx="233" cy="362" r="15" fill="#FEF3C7"/><circle cx="278" cy="362" r="15" fill="#363E80"/><circle cx="323" cy="362" r="15" fill="#363E80"/><circle cx="368" cy="362" r="38" fill="url(#LAb)"/><circle cx="368" cy="362" r="15" fill="#FEF3C7"/><circle cx="413" cy="362" r="15" fill="#363E80"/>
+</svg>
+  <text x="472" y="282" font-family="Inter Display" font-weight="700" font-size="150" fill="#EEF0FF" letter-spacing="-5.0">8 bits<tspan fill="#FBBF24">.</tspan></text>
+  <text x="476" y="350" font-family="Inter" font-size="30" fill="#A9AFD6">Um computador inteiro em lógica TTL,</text>
+  <text x="476" y="392" font-family="Inter" font-size="30" fill="#A9AFD6">sem microcontrolador e sem CPU pronta.</text>
+  <rect x="476" y="430" width="179" height="58" rx="10" fill="#0E1233" stroke="#2B3170"/>
+  <text x="498" y="468" font-family="DejaVu Sans Mono" font-size="25" fill="#A5B4FC">14 placas</text>
+  <text x="681" y="468" font-family="Inter" font-size="22" fill="#6B72A8">74LS · EEPROM · KiCad</text>
+  <g transform="translate(1062 552) scale(0.2)"><path d="M110 60 L128 34 L146 60 L156 200 H100 Z" fill="#EEF0FF"/>
+  <path d="M128 34 L146 60 L156 200 H128 Z" fill="#A9AFD6"/>
+  <rect x="84" y="208" width="88" height="16" rx="5" fill="#EEF0FF"/>
+  <g fill="none" stroke="#FBBF24" stroke-width="10" stroke-linecap="round">
+    <path d="M88 26 A 44 44 0 0 0 88 78"/><path d="M168 26 A 44 44 0 0 1 168 78"/>
+    <path d="M62 8 A 74 74 0 0 0 62 96" opacity=".55"/><path d="M194 8 A 74 74 0 0 1 194 96" opacity=".55"/>
+  </g></g>
+  <text x="1112" y="588" font-family="Inter Display" font-weight="700" font-size="30" fill="#EEF0FF">Obel<tspan fill="#FBBF24">Lab</tspan></text>
+</svg>
